@@ -1,0 +1,6 @@
+region	count	fraction
+exons	32653	0.248597
+introns	62570	0.476364
+promoters_1000bp	8605	0.065512
+downstream_200bp	1212	0.009227
+intergenic	43143	0.328461

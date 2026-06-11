@@ -1,0 +1,6 @@
+region	g4_count	g4_fraction
+exons	1721	0.066809
+introns	12731	0.494216
+promoters_1000bp	792	0.030745
+downstream_200bp	220	0.008540
+intergenic	11748	0.456056

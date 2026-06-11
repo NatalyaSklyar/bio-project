@@ -1,0 +1,6 @@
+region	total_regions	regions_with_g4	fraction_regions_with_g4
+exons	166837	2269	0.013600
+introns	141406	10240	0.072416
+promoters_1000bp	13322	287	0.021543
+downstream_200bp	13322	76	0.005705
+intergenic	11357	1400	0.123272

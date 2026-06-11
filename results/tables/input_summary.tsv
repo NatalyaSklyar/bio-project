@@ -1,0 +1,10 @@
+metric	value
+genome_fasta	/home/natalyasklyar/hse/bio/project/data/Anopheles minimus/GCF_965234385.1_idAnoMini7.1_genomic.fna
+gff	/home/natalyasklyar/hse/bio/project/data/Anopheles minimus/GCF_965234385.1_idAnoMini7.1_genomic.gff
+protein_fasta	/home/natalyasklyar/hse/bio/project/data/Anopheles minimus/GCF_965234385.1_idAnoMini7.1_protein.faa
+genome_sequence_count	323
+protein_sequence_count	22899
+gff_gene_count	13322
+gff_mrna_count	22899
+gff_exon_count	166837
+gff_cds_count	142301

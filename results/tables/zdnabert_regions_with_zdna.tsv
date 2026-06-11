@@ -1,0 +1,6 @@
+region	total_regions	regions_with_zdna	fraction_regions_with_zdna
+exons	166837	46403	0.278134
+introns	141406	40360	0.285419
+promoters_1000bp	13322	5918	0.444228
+downstream_200bp	13322	1103	0.082795
+intergenic	11357	5089	0.448094

@@ -1,0 +1,13 @@
+.venv_zdna/
+__pycache__/
+scripts/__pycache__/
+tools/zdnabert_hg_kouzine/
+tools/zhunt/a.out
+Anopheles minimus/
+group_share/
+*.zip
+.DS_Store
+__MACOSX/
+data/Anopheles minimus/GCF_965234385.1_idAnoMini7.1_genomic.fna
+data/Anopheles minimus/GCF_965234385.1_idAnoMini7.1_genomic.gff
+results/zdna/zhunt_zdna.bed

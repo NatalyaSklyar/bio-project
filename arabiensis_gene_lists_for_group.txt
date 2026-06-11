@@ -1,0 +1,607 @@
+===== Anopheles arabiensis =====
+
+--- CTCF и когезин ---
+  CTCF: transcriptional repressor CTCFL-like isoform X1
+  RAD21: double-strand-break repair protein rad21 homolog
+  SMC1: structural maintenance of chromosomes protein 1A
+  SMC3: structural maintenance of chromosomes protein 3
+  SMC3: structural maintenance of chromosomes protein 3-like
+  STAG/SA: cohesin subunit SA-1
+  NIPBL: nipped-B protein isoform X1
+  PDS5: sister chromatid cohesion protein PDS5 homolog B
+  WAPL: protein wings apart-like
+
+--- Квадруплекс в промоторе (named, 100) ---
+  BTB/POZ domain-containing protein KCTD12
+  DNA damage-regulated autophagy modulator protein 1
+  DNA translocase FtsK
+  GDP-D-glucose phosphorylase 1
+  J domain-containing protein
+  LOW QUALITY PROTEIN: pituitary homeobox homolog Ptx1-like
+  NPC intracellular cholesterol transporter 1 homolog 1b
+  RYamide receptor-like
+  SPARC
+  TWiK family of potassium channels protein 18
+  acetylcholinesterase
+  actin-5C
+  adenosine receptor A2b
+  alanine--glyoxylate aminotransferase 2-like
+  amidophosphoribosyltransferase-like
+  antigen 5 like allergen Cul n 1-like
+  beta-mannosidase
+  branched-chain-amino-acid aminotransferase, cytosolic
+  broad-complex core protein isoform X1
+  cAMP-specific 3',5'-cyclic phosphodiesterase-like isoform X1
+  cardio acceleratory peptide 2b isoform X1
+  chondroadherin-like
+  coronin-7 isoform X2
+  cytochrome P450 4c3-like
+  cytochrome c oxidase subunit 7A, mitochondrial-like
+  cytoplasmic dynein 1 light intermediate chain 2
+  diacylglycerol kinase zeta isoform X1
+  dorsal-ventral patterning protein Sog
+  ecdysone-induced protein 74EF-like
+  facilitated trehalose transporter Tret1-like
+  fatty acid hydroxylase domain-containing protein 2-like
+  forkhead box protein D1 isoform X3
+  forkhead box protein L2
+  gamma-aminobutyric acid receptor subunit beta-like
+  glutathione S-transferase theta-1
+  glutathione hydrolase 1 proenzyme-like isoform X2
+  glyoxalase domain-containing protein 4
+  head-specific guanylate cyclase
+  high mobility group protein DSP1
+  histidine-rich protein PFHRP-II
+  histone H2A.V
+  homeobox protein Hmx-like
+  inositol polyphosphate 1-phosphatase
+  keratin, type II cytoskeletal 3
+  larval cuticle protein 1-like
+  lipid storage droplets surface-binding protein 2
+  low-density lipoprotein receptor-related protein 2
+  microtubule-associated protein futsch
+  moesin/ezrin/radixin homolog 1 isoform X2
+  mucin-19-like
+  mucin-19-like isoform X3
+  mucin-5AC-like
+  myelin transcription factor 1-like
+  netrin-B-like
+  neuronal acetylcholine receptor subunit alpha-7-like
+  nose resistant to fluoxetine protein 6
+  nuclear factor 1 isoform X2
+  nucleic acid dioxygenase ALKBH1
+  nucleolar protein dao-5-like
+  origin recognition complex subunit 2
+  paired box protein Pax-6 isoform X1
+  peroxidase
+  phosphatidylinositol 3-kinase 2-like
+  potassium voltage-gated channel protein Shaker isoform X1
+  probable cardiolipin synthase (CMP-forming)
+  probable phospholipid-transporting ATPase IF isoform X3
+  probable serine/threonine-protein kinase MARK-A isoform X1
+  progestin and adipoQ receptor family member 4
+  proline-rich extensin-like protein EPR1 isoform X1
+  prostaglandin reductase 1-like
+  protein obstructor-E-like
+  protein peste-like
+  protein scalloped isoform X1
+  protein singed
+  protein sister of odd and bowel-like
+  protein stoned-A
+  protein takeout-like
+  protein tweety-like
+  protein white isoform X3
+  proton channel OtopLc isoform X2
+  proton channel OtopLc-like
+  proton-coupled amino acid transporter-like protein CG1139 isoform X2
+  pupal cuticle protein G1A
+  serine protease persephone-like
+  serine/threonine-protein kinase 32A
+  serine/threonine-protein kinase Doa-like
+  short-chain dehydrogenase/reductase family 16C member 6-like
+  synaptic vesicle glycoprotein 2B-like
+  synaptic vesicle glycoprotein 2C isoform X1
+  syntaxin-binding protein 5 isoform X1
+  tRNA methyltransferase 10 homolog A
+  thymosin beta
+  transcription factor 15-like
+  transient receptor potential channel pyrexia
+  transmembrane channel-like protein 3
+  transmembrane protein 205
+  tyrosine aminotransferase
+  ubiquitin-like-conjugating enzyme ATG10
+  zinc carboxypeptidase isoform X4
+  zinc finger SWIM domain-containing protein 8
+
+--- Z-ДНК в промоторе (named, 491) ---
+  (Lyso)-N-acylphosphatidylethanolamine lipase-like
+  2-(3-amino-3-carboxypropyl)histidine synthase subunit 2
+  26S proteasome non-ATPase regulatory subunit 10-like
+  26S proteasome regulatory subunit 6A-B
+  28S ribosomal protein S29, mitochondrial
+  39S ribosomal protein L22, mitochondrial
+  39S ribosomal protein L3, mitochondrial
+  39S ribosomal protein L38, mitochondrial
+  39S ribosomal protein L40, mitochondrial
+  39S ribosomal protein L9, mitochondrial
+  40S ribosomal protein S10b-like
+  5'-3' exonuclease PLD3-like isoform X2
+  5-hydroxyisourate hydrolase
+  6-phosphogluconate dehydrogenase, decarboxylating-like
+  AH receptor-interacting protein
+  ATP synthase lipid-binding protein, mitochondrial
+  ATP-binding cassette sub-family D member 3
+  BTB/POZ domain-containing protein 17
+  BTB/POZ domain-containing protein KCTD12
+  C-factor
+  CAD protein
+  CD81 protein-like
+  CKLF-like MARVEL transmembrane domain-containing protein 4
+  DDB1- and CUL4-associated factor 6-like
+  DDB1- and CUL4-associated factor 7
+  DNA damage-regulated autophagy modulator protein 1
+  DNA polymerase subunit gamma-1, mitochondrial
+  DNA polymerase subunit gamma-2, mitochondrial
+  DNA translocase FtsK
+  E3 ubiquitin-protein ligase HECW2
+  E3 ubiquitin-protein ligase MARCHF5-like isoform X1
+  E3 ubiquitin-protein ligase Ubr3
+  E3 ubiquitin-protein ligase znrf2
+  EF-hand calcium-binding domain-containing protein 1-like isoform X1
+  ELAV-like protein 2
+  GATA zinc finger domain-containing protein 1-like
+  GDP-D-glucose phosphorylase 1
+  HIG1 domain family member 2A, mitochondrial
+  LIM homeobox transcription factor 1-beta
+  LOW QUALITY PROTEIN: F-actin-monooxygenase Mical
+  LOW QUALITY PROTEIN: eukaryotic translation initiation factor 4B
+  LOW QUALITY PROTEIN: pituitary homeobox homolog Ptx1-like
+  LOW QUALITY PROTEIN: protein stoned-B
+  LOW QUALITY PROTEIN: rab11 family-interacting protein 5
+  LOW QUALITY PROTEIN: septin-2
+  LOW QUALITY PROTEIN: sin3 histone deacetylase corepressor complex component SDS3-like
+  MAP kinase-activating death domain protein isoform X1
+  N-acetyl-D-glucosamine kinase
+  NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 1
+  NADP-dependent malic enzyme isoform X1
+  NADPH--cytochrome P450 reductase isoform X2
+  NCK-interacting protein with SH3 domain
+  NECAP-like protein CG9132
+  NFU1 iron-sulfur cluster scaffold homolog, mitochondrial-like
+  PHD finger protein 14
+  RING finger protein 141-like
+  RING finger protein unkempt
+  RNA-binding motif protein, X-linked 2
+  RNA-binding protein FUS
+  RNA-binding protein squid-like isoform X3
+  RYamide receptor-like
+  SET domain-containing protein SmydA-8
+  SET domain-containing protein SmydA-8 isoform X2
+  SPARC
+  SRA stem-loop-interacting RNA-binding protein, mitochondrial-like
+  SREBP regulating gene protein
+  SUMO-conjugating enzyme UBC9-B-like
+  TBC domain-containing protein kinase-like protein
+  TOX high mobility group box family member 4-like
+  TWiK family of potassium channels protein 18
+  UNC93-like protein MFSD11
+  UNC93-like protein isoform X2
+  V-type proton ATPase subunit d
+  XK-related protein 6
+  abl interactor 2
+  acetylcholine receptor subunit alpha-like isoform X1
+  acetylcholine receptor subunit alpha-like isoform X6
+  acetylcholine receptor subunit beta-like 1
+  acetylcholinesterase
+  achaete-scute complex protein T4-like
+  actin cytoskeleton-regulatory complex protein pan1-like
+  actin-5C
+  actin-related protein 2 isoform X2
+  activating signal cointegrator 1 complex subunit 2
+  activin receptor type-2A
+  acyl-CoA-binding domain-containing protein 6
+  acyl-CoA-binding protein
+  adenosine receptor A2b-like
+  adenosylhomocysteinase
+  adenylate cyclase type 9 isoform X1
+  adenylate cyclase, terminal-differentiation specific-like
+  adenylate kinase isoenzyme 6 homolog
+  alanine aminotransferase 1
+  alanine--glyoxylate aminotransferase 2-like
+  all trans-polyprenyl-diphosphate synthase PDSS1-like
+  alpha-(1,3)-fucosyltransferase C
+  alpha-2Db adrenergic receptor
+  alpha-ketoglutarate-dependent dioxygenase alkB homolog 7, mitochondrial
+  amelogenin-like
+  amidophosphoribosyltransferase-like
+  aminopeptidase N
+  aminopeptidase N-like
+  ankyrin repeat and LEM domain-containing protein 2 homolog isoform X2
+  anoctamin-1 isoform X2
+  antigen 5 like allergen Cul n 1-like
+  armadillo segment polarity protein isoform X1
+  ataxin-1-like
+  beta-mannosidase
+  bifunctional arginine demethylase and lysyl-hydroxylase PSR isoform X1
+  bis(5'-adenosyl)-triphosphatase ENPP4-like
+  blood vessel epicardial substance
+  brahma-associated protein of 60 kDa-like
+  branched-chain-amino-acid aminotransferase, cytosolic
+  broad-complex core protein isoform X1
+  bromodomain adjacent to zinc finger domain protein 1A
+  cAMP-specific 3',5'-cyclic phosphodiesterase-like isoform X1
+  cadherin-86C isoform X1
+  calcium-binding mitochondrial carrier protein Aralar1 isoform X4
+  calcium/calmodulin-dependent protein kinase type II alpha chain
+  cap-specific mRNA (nucleoside-2'-O-)-methyltransferase 1
+  carbonic anhydrase-related protein 10
+  carboxypeptidase B-like
+  carboxypeptidase M isoform X4
+  cardio acceleratory peptide 2b isoform X1
+  casein kinase I-like
+  caspase-like
+  cation-independent mannose-6-phosphate receptor
+  cecropin-A
+  cecropin-B
+  cell cycle control protein 50A
+  cell division cycle and apoptosis regulator protein 1-like
+  centrosome-associated protein CEP250 isoform X1
+  chaoptin
+  chitinase-3-like protein 2
+  chloride intracellular channel exc-4 isoform X2
+  cholesterol 7-desaturase nvd
+  chondroadherin-like
+  chondroitin sulfate synthase 1 isoform X2
+  chromatin modification-related protein eaf-1-like
+  chromosome-associated kinesin KIF4A-like isoform X1
+  clusterin-associated protein 1
+  coactosin-like protein
+  coagulation factor IX-like isoform X1
+  complex I assembly factor ACAD9, mitochondrial
+  complex I intermediate-associated protein 30, mitochondrial
+  contactin
+  coronin-7 isoform X2
+  corticotropin-releasing factor-binding protein
+  cyclic AMP response element-binding protein B isoform X3
+  cytochrome P450 307a1
+  cytochrome P450 315a1, mitochondrial
+  cytochrome P450 4c3-like
+  cytochrome P450 4d2-like
+  cytochrome P450 4g15-like
+  cytochrome c oxidase subunit 6A, mitochondrial
+  cytoplasmic FMR1-interacting protein
+  cytoplasmic dynein 1 light intermediate chain 2
+  death-associated protein kinase related-like isoform X2
+  delta-sarcoglycan
+  derlin-2
+  diacylglycerol kinase zeta isoform X1
+  diacylglycerol lipase-alpha isoform X1
+  dihydropyrimidine dehydrogenase [NADP(+)] isoform X2
+  disks large 1 tumor suppressor protein isoform X1
+  dnaJ homolog subfamily A member 4-like
+  dnaJ homolog subfamily C member 25 homolog
+  dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit STT3A
+  dorsal-ventral patterning protein Sog
+  doublesex- and mab-3-related transcription factor A2 isoform X1
+  dual specificity mitogen-activated protein kinase kinase 6
+  dual specificity protein phosphatase CDC14A isoform X2
+  dystrobrevin-1
+  ecdysone-induced protein 74EF-like
+  echinoderm microtubule-associated protein-like CG42247
+  ethanolamine kinase
+  exostosin-2
+  facilitated trehalose transporter Tret1-like
+  fatty acid hydroxylase domain-containing protein 2 isoform X2
+  fatty acid hydroxylase domain-containing protein 2-like
+  fibrinogen-like protein A
+  fibroin heavy chain
+  fibroin heavy chain-like
+  filaggrin-like
+  forkhead box protein D1 isoform X3
+  forkhead box protein K2-like isoform X1
+  forkhead box protein L2
+  frizzled-3
+  gametocyte-specific factor 1 homolog
+  gamma-aminobutyric acid receptor subunit alpha-6 isoform X1
+  gamma-aminobutyric acid receptor subunit beta-like
+  general odorant-binding protein 45-like
+  general odorant-binding protein 69-like
+  general odorant-binding protein 99a
+  general odorant-binding protein 99b-like
+  glucose-induced degradation protein 4 homolog
+  glucose-induced degradation protein 8 homolog
+  glutamate receptor ionotropic, kainate 2 isoform X3
+  glutamate receptor ionotropic, kainate 2-like
+  glutamate receptor-interacting protein 1
+  glutamine-dependent NAD(+) synthetase isoform X2
+  glutathione S-transferase theta-1-like
+  glycine receptor subunit alpha-4-like
+  glycine, alanine and asparagine-rich protein-like
+  glycine-rich selenoprotein-like
+  glycosaminoglycan xylosylkinase homolog isoform X2
+  glyoxalase domain-containing protein 4
+  guanine nucleotide-releasing factor 2 isoform X4
+  guanylate cyclase soluble subunit beta-1 isoform X1
+  head-specific guanylate cyclase
+  high mobility group protein DSP1
+  histidine--tRNA ligase, cytoplasmic isoform X1
+  histidine-rich protein PFHRP-II
+  histone H2A.V
+  histone deacetylase 6 isoform X2
+  histone lysine acetyltransferase CREBBP isoform X1
+  histone-lysine N-methyltransferase EHMT2-like
+  histone-lysine N-methyltransferase Suv4-20
+  homeobox protein B-H1-like
+  homeobox protein Hmx-like
+  homeobox protein slou
+  homeotic protein female sterile
+  homeotic protein ocelliless isoform X1
+  hormone receptor 4-like
+  hornerin
+  inhibin beta chain
+  inositol polyphosphate 1-phosphatase
+  inositol polyphosphate-4-phosphatase type I A isoform X3
+  integrin alpha-PS1 isoform X2
+  integrin beta-PS isoform X1
+  integumentary mucin C.1-like
+  intraflagellar transport protein 140 homolog
+  ionotropic receptor 93a
+  irregular chiasm C-roughest protein-like
+  kelch-like protein 28
+  keratin, type II cytoskeletal 3
+  kinesin heavy chain
+  kinesin-like protein KIF2A isoform X1
+  larval cuticle protein 1-like
+  leucine-rich repeat extensin-like protein 2
+  leucine-rich repeat extensin-like protein 3
+  leucine-rich repeat serine/threonine-protein kinase 1 isoform X1
+  leupaxin
+  lipid storage droplets surface-binding protein 2
+  lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex, mitochondrial
+  longitudinals lacking protein, isoforms H/M/V-like
+  low-density lipoprotein receptor-related protein 2
+  low-density lipoprotein receptor-related protein 4 isoform X1
+  lysine--tRNA ligase isoform X1
+  lysophosphatidylcholine acyltransferase-like
+  max-like protein X isoform X1
+  microsomal glutathione S-transferase 1-like
+  microsomal glutathione S-transferase 1-like isoform X2
+  microtubule-associated protein futsch
+  microtubule-associated protein futsch-like
+  migration and invasion enhancer 1
+  mitochondrial amidoxime reducing component 2-like isoform X3
+  mitochondrial amidoxime-reducing component 1-like
+  mitochondrial coenzyme A transporter SLC25A42
+  mitochondrial import inner membrane translocase subunit Tim9
+  mitochondrial ornithine transporter 1
+  mitochondrial transcription rescue factor 1
+  mitochondrial-processing peptidase subunit beta
+  mitotic spindle assembly checkpoint protein MAD2A
+  moesin/ezrin/radixin homolog 1 isoform X2
+  monocarboxylate transporter 2-like isoform X2
+  monocarboxylate transporter 5
+  mucin-19
+  mucin-19 isoform X1
+  mucin-19-like
+  mucin-19-like isoform X3
+  mucin-2-like
+  mucin-5AC-like
+  multifunctional protein ADE2
+  muscle-specific protein 20-like
+  myelin transcription factor 1-like
+  myophilin
+  nascent polypeptide-associated complex subunit alpha, muscle-specific form isoform X1
+  negative elongation factor D
+  netrin-A-like isoform X1
+  netrin-B-like
+  neuferricin homolog
+  neural Wiskott-Aldrich syndrome protein isoform X1
+  neurobeachin isoform X1
+  neurogenic locus Notch protein isoform X2
+  neurogenic protein mastermind
+  neuroglian isoform X1
+  neuronal acetylcholine receptor subunit alpha-7-like
+  nose resistant to fluoxetine protein 6
+  nose resistant to fluoxetine protein 6-like
+  nuclear factor 1 isoform X2
+  nuclear pore complex protein Nup153-like isoform X2
+  nuclear transcription factor Y subunit gamma-like
+  nucleic acid dioxygenase ALKBH1
+  octopamine receptor Oamb-like
+  osteopetrosis-associated transmembrane protein 1
+  outer dynein arm-docking complex subunit 3
+  paired box protein Pax-1-like
+  paired box protein Pax-6 isoform X1
+  paired box protein Pax-6-like isoform X1
+  paired box protein Pax-8 isoform X1
+  palmitoyltransferase ZDHHC5-like
+  palmitoyltransferase ZDHHC6
+  pancreatic triacylglycerol lipase-like
+  patj homolog
+  peptidoglycan-recognition protein 2-like
+  peptidyl-prolyl cis-trans isomerase-like
+  peroxidase
+  peroxiredoxin-2
+  phenoloxidase-activating factor 1-like
+  phosphatidylglycerophosphatase and protein-tyrosine phosphatase 1 isoform X1
+  phosphatidylinositide phosphatase SAC2 isoform X3
+  phosphatidylinositol 3-kinase 2-like
+  phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform
+  phosphatidylinositol-3-phosphatase SAC1
+  phosphoglycolate phosphatase 2
+  phospholipase A1 3 isoform X2
+  phosphoribosyl pyrophosphate synthase-associated protein 2 isoform X3
+  platelet-activating factor acetylhydrolase IB subunit beta homolog
+  plexin-A2 isoform X1
+  pollen-specific leucine-rich repeat extensin-like protein 1
+  poly(ADP-ribose) glycohydrolase
+  polyadenylate-binding protein 3-like
+  polyhomeotic-proximal chromatin protein-like isoform X2
+  post-GPI attachment to proteins factor 2-like
+  potassium voltage-gated channel protein Shaker isoform X1
+  pregnancy-specific beta-1-glycoprotein 11-like
+  probable 2-oxoglutarate dehydrogenase E1 component DHKTD1 homolog, mitochondrial
+  probable E3 ubiquitin-protein ligase makorin-2
+  probable cyclin-dependent serine/threonine-protein kinase DDB_G0292550
+  probable cytochrome P450 9f2
+  probable cytosolic oligopeptidase A
+  probable glutathione peroxidase 2
+  probable methylthioribulose-1-phosphate dehydratase isoform X2
+  probable phospholipid-transporting ATPase IF isoform X3
+  probable serine/threonine-protein kinase DDB_G0282963 isoform X1
+  probable serine/threonine-protein kinase MARK-A isoform X1
+  progestin and adipoQ receptor family member 4
+  programmed cell death protein 4
+  proline-rich extensin-like protein EPR1 isoform X1
+  proline-rich receptor-like protein kinase PERK8 isoform X1
+  prolyl endopeptidase FAP isoform X1
+  prostaglandin reductase 1-like
+  protein 60A-like isoform X2
+  protein FAM107B isoform X1
+  protein GPR107
+  protein Hook homolog 1-like isoform X1
+  protein Mo25
+  protein VAC14 homolog
+  protein amalgam isoform X1
+  protein big brother isoform X1
+  protein deltex
+  protein halfway isoform X1
+  protein lap4 isoform X1
+  protein lava lamp
+  protein mab-21
+  protein mab-21-like
+  protein obstructor-E
+  protein obstructor-E-like
+  protein piccolo
+  protein retinal degeneration B isoform X1
+  protein scalloped isoform X1
+  protein sel-1 homolog 1
+  protein sevenless isoform X3
+  protein shifted-like isoform X2
+  protein singed
+  protein single-minded-like isoform X2
+  protein singles bar
+  protein sister of odd and bowel-like
+  protein spindle-F
+  protein stoned-A
+  protein stunted-like isoform X1
+  protein tailless
+  protein takeout-like
+  protein toll-like
+  protein toll-like isoform X2
+  protein tweety-like
+  protein tweety-like isoform X2
+  protein twisted gastrulation-like
+  protein unc-13 homolog A isoform X2
+  protein virilizer
+  protein white isoform X3
+  protein wings apart-like
+  protein yellow
+  protein-L-isoaspartate(D-aspartate) O-methyltransferase isoform X1
+  proton channel OtopLc isoform X1
+  proton channel OtopLc isoform X2
+  proton channel OtopLc-like
+  proton channel OtopLc-like isoform X2
+  proton-associated sugar transporter A
+  proton-coupled amino acid transporter 2-like
+  proton-coupled amino acid transporter-like protein CG1139 isoform X2
+  pupal cuticle protein 27
+  pupal cuticle protein G1A
+  putative lipoyltransferase 2, mitochondrial
+  putative nuclease HARBI1
+  putative odorant receptor 83c
+  rRNA N6-adenosine-methyltransferase METTL5
+  rab GTPase-binding effector protein 1 isoform X1
+  ragulator complex protein LAMTOR3 homolog
+  ras-GEF domain-containing family member 1B-like isoform X2
+  ras-related protein Rab-39B
+  receptor-binding cancer antigen expressed on SiSo cells
+  recombination repair protein 1-like isoform X1
+  regulator of nonsense transcripts 2
+  regulator of telomere elongation helicase 1 homolog
+  retinol dehydrogenase 12
+  retinol dehydrogenase 7
+  rho GTPase-activating protein 190 isoform X1
+  rho guanine nucleotide exchange factor 10
+  rho-associated protein kinase 1
+  rhythmically expressed gene 2 protein-like
+  ribosome biogenesis protein NOP53
+  serine protease 48-like
+  serine protease Hayan-like
+  serine protease persephone-like
+  serine-rich adhesin for platelets isoform X2
+  serine/arginine repetitive matrix protein 2 isoform X1
+  serine/threonine-protein kinase 32A
+  serine/threonine-protein kinase D3
+  serine/threonine-protein kinase Doa-like
+  serine/threonine-protein kinase S6KL
+  serine/threonine-protein kinase Smg1-like
+  serine/threonine-protein kinase ULK3
+  serine/threonine-protein kinase tousled-like 1 isoform X2
+  sex-lethal homolog
+  short-chain dehydrogenase/reductase family 16C member 6-like
+  signal transducer and transcription activator isoform X1
+  sodium channel protein Nach
+  sodium channel protein Nach-like
+  sodium- and chloride-dependent GABA transporter 1-like
+  solute carrier family 25 member 35-like
+  solute carrier family 35 member E1 homolog
+  solute carrier family 52, riboflavin transporter, member 3-A
+  sorting nexin-29
+  surfeit locus protein 4 homolog
+  sushi, von Willebrand factor type A, EGF and pentraxin domain-containing protein 1
+  sushi, von Willebrand factor type A, EGF and pentraxin domain-containing protein 1-like
+  synaptic vesicle glycoprotein 2B-like
+  synaptic vesicle glycoprotein 2C isoform X1
+  syndetin
+  syntaxin-16
+  syntaxin-4
+  syntaxin-binding protein 5 isoform X1
+  tRNA methyltransferase 10 homolog A
+  tRNA-dihydrouridine(20) synthase [NAD(P)+]-like
+  tektin-3-like isoform X1
+  teneurin-a isoform X1
+  tether containing UBX domain for GLUT4
+  thioredoxin domain-containing protein 5 homolog
+  thioredoxin reductase 1, mitochondrial isoform X4
+  thymosin beta
+  titin-like isoform X1
+  trace amine-associated receptor 4-like isoform X1
+  trafficking protein particle complex subunit 1
+  transcription factor 15-like
+  transcription factor Sp8-like
+  transcription factor btd
+  transcription factor kayak isoform X1
+  transcriptional regulator ovo-like
+  transferrin
+  transient receptor potential channel pyrexia
+  transient receptor potential channel pyrexia-like
+  transient receptor potential protein
+  transmembrane emp24 domain-containing protein 3
+  transmembrane emp24 domain-containing protein bai
+  transmembrane protein 181 isoform X1
+  transmembrane protein 199 isoform X2
+  transmembrane protein 205
+  transmembrane protein fend-like
+  tropomodulin isoform X1
+  tumor necrosis factor receptor superfamily member wengen isoform X1
+  tyrosine aminotransferase
+  ubiquinone biosynthesis monooxygenase COQ6, mitochondrial isoform X1
+  ubiquitin carboxyl-terminal hydrolase 45
+  ubiquitin carboxyl-terminal hydrolase 8 isoform X3
+  ubiquitin-conjugating enzyme E2-17 kDa
+  ubiquitin-like-conjugating enzyme ATG10
+  uridine phosphorylase 1 isoform X2
+  vacuolar-sorting protein SNF8
+  vegetative cell wall protein gp1-like
+  vesicle transport protein SEC20
+  vesicle-associated membrane protein 7
+  von Willebrand factor A domain-containing protein 8
+  xaa-Pro aminopeptidase ApepP-like
+  xenotropic and polytropic retrovirus receptor 1-like
+  xylulose kinase
+  zinc carboxypeptidase isoform X4
+  zinc finger CCCH domain-containing protein 13-like isoform X1
+  zinc finger SWIM domain-containing protein 8
+  zinc finger protein 1
+  zinc finger protein 525-like
